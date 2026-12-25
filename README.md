@@ -1,16 +1,142 @@
-# React + Vite
+# 🎬 MYVERSE
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Your Personal Entertainment Universe**
 
-Currently, two official plugins are available:
+MYVERSE is a personal entertainment library where you can organize, track, and manage your favourite movies, anime, web series, and storyline games — all in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Keep track of what you've completed and what you plan to watch or play next!
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🔐 **Google Authentication** – Sign in securely using your Google account.
+- 🎬 **Personal Library** – Manage your own collection of entertainment titles.
+- 📌 **Watchlist** – Add movies, anime, web series, and games you plan to explore.
+- ✅ **Mark as Completed** – Move titles from your Watchlist to your Completed Library.
+- ➕ **Add Titles** – Add individual titles using a simple form.
+- 📦 **Bulk Upload** – Add multiple titles at once using JSON.
+- ✏️ **Edit Titles** – Update title information whenever needed.
+- 🗑️ **Delete Titles** – Remove titles from your collection.
+- 🖼️ **Poster Display** – Display posters using image URLs.
+- ⭐ **Ratings** – Give ratings to titles in your collection.
+- 🔍 **Search and Filter** – Find titles and browse by category.
+- 📊 **Statistics** – View your library statistics and ratings.
+- 📚 **Custom Collections** – Organize titles into your own collections.
+- 🎨 **Dark Cinematic UI** – Enjoy a Netflix-inspired interface.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📂 Categories
+
+MYVERSE currently supports:
+
+- Movies
+- Anime
+- Web Series
+- Storyline Games
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Vite | Development server and build tool |
+| JavaScript | Application logic |
+| CSS | Styling and responsive design |
+| Firebase Authentication | User authentication |
+| Cloud Firestore | Database |
+| Git & GitHub | Version control |
+
+---
+
+## 🔥 Firebase Integration
+
+MYVERSE uses Firebase for:
+
+- Google authentication.
+- Secure user-specific data access.
+- Storing entertainment titles.
+- Managing custom collections.
+- Synchronizing data with Firestore.
+
+Each user's library is associated with their authenticated account.
+
+---
+
+## 🚀 Getting Started
+
+Follow these steps to run MYVERSE locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd MYVERSE
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Firebase
+
+Create a Firebase project and enable:
+
+- Authentication (Google sign-in).
+- Cloud Firestore.
+
+Configure your Firebase credentials in:
+
+```text
+src/services/firebase.js
+```
+
+Use your own Firebase project configuration.
+
+### 5. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to access MYVERSE.
+
+---
+
+## 📸 Screenshots
+
+Screenshots of the MYVERSE interface will be added here.
+
+<!-- Add screenshots here -->
+
+---
+
+## 🗺️ Future Improvements
+
+- More detailed library statistics.
+- Improved poster and title management.
+- Additional sorting and filtering options.
+- Enhanced user interface and experience.
+- More personalization features.
+
+---
+
+## 👨‍💻 Developer
+
+**MYVERSE** — A personal project built to bring all my entertainment interests together in one place.
+
+---
+
+⭐ If you like this project, consider giving the repository a star!
+
+**MYVERSE — One Universe. Every Story.**
